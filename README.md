@@ -1,6 +1,6 @@
 # Hi, I'm Mehak! 👋
 
-🎓 B.Tech Computer Science Engineering Student  
+🎓B.Tech CSE Student | Python | Data Analytics | Machine Learning | Building Data-Driven Projects
 📊 Aspiring Data Analyst | Machine Learning Enthusiast
 
 I'm passionate about working with data, discovering patterns, and building projects that solve real-world problems. I'm currently developing my skills in Python, data analytics, and machine learning.
